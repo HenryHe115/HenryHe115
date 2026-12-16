@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Henry-Boer">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Henry-Boer+%F0%9F%91%8B;Xi'an+University+of+Technology+%C2%B7+CS;Java+%26+Python+Developer+%7C+SWE+Intern+Candidate;Building+Backend+Systems%2C+RAG+%26+AI+Workflows" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Henry+He+%F0%9F%91%8B;Xi'an+University+of+Technology+%C2%B7+CS;Java+%26+Python+Developer+%7C+SWE+Intern+Candidate;Building+Backend+Systems%2C+RAG+%26+AI+Workflows" alt="Typing SVG" />
 </a>
 
 <p>
